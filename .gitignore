@@ -1,0 +1,18 @@
+# Runtime files — never commit these
+.env
+adbot.db
+.install_date
+
+# Logs and uploads
+logs/
+uploads/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Build artifacts
+build/
+dist/
+*.spec

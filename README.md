@@ -1,3 +1,6 @@
+The most advanced Telegram advertising bot — multi-account delivery, auto-scheduler, subscription plans, crypto payments & full admin panel. TG AdBot | Telegram Ads | TG Forwarder | Telegram Auto Forwarder | TGAds
+
+
 # BurstAds AdBot
 
 <div align="center">
