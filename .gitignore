@@ -1,18 +1,62 @@
-# Runtime files — never commit these
-.env
-adbot.db
-.install_date
-
-# Logs and uploads
+# ---------------------------------------------------------------------------
+#  Runtime data - created on first launch, never committed
+# ---------------------------------------------------------------------------
+# config.json holds your real api_id / api_hash. sessions/ are full account
+# credentials: anyone with those files can log in as that Telegram account.
+data/
+sessions/
 logs/
-uploads/
+cache/
+GROUPS.txt
+LOGS.txt
 
-# Python cache
-__pycache__/
-*.pyc
-*.pyo
+# ---------------------------------------------------------------------------
+#  Secrets
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
 
-# Build artifacts
-build/
+# Build secrets: the shared HMAC secret and vault salt compiled into AdBot.exe.
+# This repository is public - publishing these would let anyone forge a licence
+# response. Keep them on the build machine only. See _secrets.example.py.
+adbot/licensing/_secrets.py
+
+# ---------------------------------------------------------------------------
+#  Build output
+# ---------------------------------------------------------------------------
 dist/
-*.spec
+build/AdBot/
+*.manifest
+
+# ---------------------------------------------------------------------------
+#  Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---------------------------------------------------------------------------
+#  Node / Vercel (server/)
+# ---------------------------------------------------------------------------
+node_modules/
+.vercel/
+.next/
+
+# ---------------------------------------------------------------------------
+#  Editors / OS
+# ---------------------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
+.DS_Store

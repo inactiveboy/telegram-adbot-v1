@@ -1,3 +1,9 @@
+> **Archived.** This documents BurstAds AdBot v1 (subscription plans, crypto payments,
+> Telegram bot front end). It is kept for reference only and does not describe the
+> current terminal edition. See the root README.md instead.
+
+---
+
 # BurstAds AdBot — Deployment Guide
 
 Get the bot running in under 5 minutes. No coding required.

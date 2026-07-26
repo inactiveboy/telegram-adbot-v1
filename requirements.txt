@@ -1,0 +1,13 @@
+# Runtime dependencies. Python 3.9 - 3.14.
+# Lower bounds are the oldest versions actually tested against; upper bounds are
+# deliberately absent so a fresh install picks up security fixes.
+
+telethon>=1.44.0
+prompt_toolkit>=3.0.0
+python-cfonts>=1.5.2
+Pillow>=9.0.0
+requests>=2.28.0
+
+# Licence vault encryption (AES via Fernet + PBKDF2). Without it the vault
+# falls back to a weaker built-in cipher, so keep it installed.
+cryptography>=41.0.0
